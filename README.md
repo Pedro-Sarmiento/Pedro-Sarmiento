@@ -12,28 +12,38 @@
 
 ### >_ About Me
 
-I build AI systems and make sure they run in production. Currently AI Engineer at **ITgest**, working on different projects such as **Bee2Fire** — an AI-driven fire detection platform for industrial environments that combines thermal and optical camera feeds for real-time risk monitoring.
+I build AI systems and make sure they run in production. I'm an AI Engineer at **ITgest**, where I take computer vision models from dataset to edge device to production server: fire and smoke detection on thermal and optical cameras, environmental monitoring and LLM agents for internal workflows.
 
-My work spans the full stack, from the AI detection layer down to deployment: extending ML / computer vision pipelines, modernizing container stacks, automating CI/CD, and shipping new functionality to clients.
+My work spans the full stack: data curation and synthetic data, training and evaluating detectors, quantizing them for NPUs, and building the backend, web, MQTT messaging and container deployments around them.
 
-I started in data science (BSc at ULPGC), but when LLMs exploded in 2022/23 I went all-in. My Bachelor's Thesis focused on **detecting, mitigating, and evaluating hallucinations in RAG systems** for critical environments.
+I started in data science (BSc at ULPGC), and when LLMs exploded in 2022/23 I went all-in. My Bachelor's Thesis focused on **detecting, mitigating and evaluating hallucinations in RAG systems** for critical environments.
 
-**MSc in Artificial Intelligence** at UNIR, with a Master's Thesis comparing predictive models for promotion and relegation in **LaLiga Hypermotion**. Also an advanced **DevOps & Cloud** program — because keeping AI systems running in production is just as interesting as building them.
+Completed an **MSc in Artificial Intelligence** at UNIR (2026), with a Master's Thesis comparing predictive models for promotion and relegation in **LaLiga Hypermotion**. Also an advanced **DevOps & Cloud** program, because keeping AI systems running in production is just as interesting as building them.
 
-If you're working on AI in production, I'd love to connect.
+These days I'm focused on **generative AI, agents and applied ML**. If you're working on AI in production, I'd love to connect.
 
 ---
 
 ### >_ Featured Work
 
-Some of my work lives in private repositories due to commercial agreements. Here's an overview:
+**Public**
 
-| Project | Status | Description |
-| :--- | :--- | :--- |
-| **Bee2Fire** | Private — ITgest | AI-driven fire detection platform for industrial environments. Thermal + optical camera fusion, real-time risk monitoring. Full-stack contributions: AI pipeline, CI/CD automation, container stack, backend & frontend. |
-| **GPT-4 Domain App** | Public | Web application built on GPT-4 with advanced prompt engineering. Three interaction modes: text-to-text, TTS (ElevenLabs), STT (DeepGram). React + Flask. |
-| **TFG — Hallucination Mitigation in RAG** | Academic | Bachelor's Thesis. Detection, mitigation, and evaluation techniques for hallucinations in LLMs operating in critical environments. |
-| **TFM — LaLiga Hypermotion Predictor** | In progress | Master's Thesis. Comparative study of predictive models for promotion and relegation in Spanish football's second division. |
+| Project | Description |
+| :--- | :--- |
+| **[LaLiga Hypermotion Predictor](https://github.com/Pedro-Sarmiento/Prediccion-de-ascensos-y-descensos-en-LaLiga-Hypermotion)** | Master's Thesis (completed, 2026). Seven predictive approaches (Double Poisson to gradient boosting and MLP) benchmarked against the betting market over 16 seasons, plus Monte Carlo simulation of promotion and relegation odds. |
+| **[Visual Panda](https://github.com/Pedro-Sarmiento/visual-panda)** | No-code pandas in the browser: every click generates and runs real pandas code via Pyodide. Data never leaves your machine. Next.js, 92 tests. |
+| **[How to Drive](https://github.com/Pedro-Sarmiento/howtodrive-decisions)** | Voice-driven driving game with in-browser models: Whisper for speech and a decision classifier, Three.js and Rapier for the scene. |
+| **[Aluora](https://github.com/Pedro-Sarmiento/Aluora)** | Python library (on PyPI) that combines three methods to detect hallucinations in LLM answers for RAG systems. |
+| **[TPMDB](https://github.com/Pedro-Sarmiento/TPMDB)** | Personal movie and series tracker with TMDB, Docker and a Prometheus/Loki/Grafana monitoring stack. |
+
+**Private (ITgest)**
+
+| Project | Description |
+| :--- | :--- |
+| **Bee2Fire** | AI fire detection for industrial sites: edge boxes with thermal and optical cameras running detection on an NPU, a containerized microservices server and MQTT over TLS. In production at waste-management plants. |
+| **Smoke detection in the wild** | Live A/B evaluation of smoke detectors on 100+ cameras across several countries, human review of 25k images, retraining and NPU recalibration. |
+| **Environmental monitoring platform** | River-level and flood alerts, weather, satellite fire data and PTZ cameras with AI: PLC → MQTT → Node.js → web, plus a multi-agent reporting pipeline. |
+| **LLM agents** | Scheduled agents that research and write business reports and screen public tenders against a rubric. |
 
 ---
 
@@ -62,14 +72,20 @@ Some of my work lives in private repositories due to commercial agreements. Here
   <img src="https://img.shields.io/badge/Whisper-000000?style=flat-square&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/ElevenLabs-181818?style=flat-square&logoColor=white" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logoColor=white" />
 </p>
 <br>
 
 **[ Backend, Infrastructure & DevOps ]**
 <p align="left">
   <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" />
   <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
   <img src="https://img.shields.io/badge/GitLab_CI/CD-FC6D26?style=flat-square&logo=gitlab&logoColor=white" />
