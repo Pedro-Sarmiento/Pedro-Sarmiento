@@ -2,7 +2,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/AI_Engineer-ITgest-0A0A0A?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cantabria_Tech_Talent-Program-004b87?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/MSc-Artificial_Intelligence-8E44AD?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/UNIR-DevOps_Program-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
   <img src="https://img.shields.io/badge/BSc-Data_Science_&_Engineering-2496ED?style=for-the-badge&logoColor=white" />
